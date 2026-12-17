@@ -88,43 +88,8 @@ Try the deployed application here:
 
 The application allows users to enter relevant indicators and receive a predicted happiness score.
 
-## 💻 How to Run the Project Locally
 
-1. Clone the repository:
 
-```bash
-git clone https://github.com/Abdulbasit321-b/world-happiness-predictor.git
-```
-
-2. Navigate into the project folder:
-
-```bash
-cd world-happiness-predictor
-```
-
-3. Install the dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-4. Run the Streamlit application:
-
-```bash
-streamlit run app.py
-```
-
-## 📁 Project Structure
-
-```text
-world-happiness-predictor/
-│
-├── ML_project 1.ipynb
-├── app.py
-├── happiness_model.joblib
-├── requirements.txt
-└── README.md
-```
 
 ## 📌 Key Learning Outcomes
 - Data cleaning and preprocessing.
